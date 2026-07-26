@@ -16,14 +16,6 @@ test whether marital status relates to weekly hobby hours.
   7. One-way ANOVA — hobby hours vs marital status
   8. Tukey HSD post-hoc test
 
-## Dataset
-
-This notebook expects a CSV with survey responses (columns like employment
-status, education, marital status, and empowerment-related questions). The
-raw dataset is **not included** in this repo (see `.gitignore`) since it may
-contain personal survey responses.
-
-
 
 ## Setup
 
